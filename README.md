@@ -21,6 +21,15 @@ This is an opinionated template to give you a kick start into writing a LaTeX do
 
 - If you get an ghcr access error, try to logout from existing connection:
 
+## Version
+
+If you tag your version, next release will be published.
+
+`
+git tag -a v2027.1 -m "First 2027 Release"
+git push origin v2027.1
+`
+
 ``` 
  docker logout ghcr.io
 ```
